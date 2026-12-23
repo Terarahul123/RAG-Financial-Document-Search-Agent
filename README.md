@@ -1,16 +1,4 @@
-# DADA2 — Agentic RAG over SEC filings
-
-**Fill in both sections at the bottom before you submit.** Keep the deployed
-app line exactly in this form; it is how your app gets found and graded.
-
-## Getting started
-
-There is no separate spec. The instructions are in the notebooks, and
-`DADA2_00_Start_Here.ipynb` is the one to open first: it explains the
-assignment, the setup, the grading, and what each of the four notebooks after
-it asks for. Work through them in order.
-
-Get the files the same way as every class day: pull, then work in a copy:
+Get the files the same way below:  pull, then work in a copy:
 
 ```bash
 cd lecture-files
@@ -28,20 +16,11 @@ Deploying is `DEPLOY.md`.
 
 ---
 
-## Submission
-
 ```
 Deployed app: https://sec-filings-agent-8qkr.onrender.com
 ```
 
-ADD YOUR NAME TO YOUR RENDER PROJECT SO THE LINK CAN BE PERSONALIZED.
-
-PLEASE ENSURE YOUR URL WORKS BY TESTING IT IN INCOGNITO MODE.
-
 ### Write-up
-
-Paste the write-up from notebook 04 (TODO 4.3) here, under the same five
-headings.
 
 **Conditions :** I used Gemini 3.5 Flash-Lite, Clef-Flash as the decision model, Qwen3 embeddings, and Cohere Rerank. I split the documents into 1,200-character chunks with 150 overlap and stored them in Pinecone, k = 5, and a rerank pool of 10.  I tested the routers on 24 questions and the agents on 14.
 
